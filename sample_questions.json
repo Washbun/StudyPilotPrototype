@@ -1,0 +1,42 @@
+{
+  "DBMS": {
+    "Normalization": 15,
+    "SQL Queries": 12,
+    "Transaction Management": 10,
+    "Relational Model": 8,
+    "Concurrency Control": 5,
+    "Indexing and Hashing": 3
+  },
+  "OS": {
+    "Memory Management": 14,
+    "Deadlocks": 12,
+    "Process Management": 10,
+    "CPU Scheduling": 8,
+    "File Systems": 6,
+    "Disk Scheduling": 4
+  },
+  "CN": {
+    "Network Layer Routing": 16,
+    "Transport Layer (TCP/UDP)": 12,
+    "Data Link Layer Protocols": 10,
+    "OSI and TCP/IP Models": 8,
+    "Application Layer Protocols": 5,
+    "Network Security": 4
+  },
+  "Math": {
+    "Linear Algebra": 14,
+    "Statistics": 11,
+    "Probability": 10,
+    "Calculus": 9,
+    "Discrete Mathematics": 6,
+    "Numerical Methods": 5
+  },
+  "Software Engineering": {
+    "Software Testing": 13,
+    "Software Design": 11,
+    "Agile Methodologies": 9,
+    "SDLC Models": 8,
+    "Requirements Engineering": 7,
+    "Software Maintenance": 4
+  }
+}

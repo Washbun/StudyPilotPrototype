@@ -1,0 +1,46 @@
+{
+  "semester": 5,
+  "branch": "B.Tech Computer Science",
+  "subjects": {
+    "DBMS": [
+      {"topic": "Relational Model", "difficulty": 3, "weightage": 15},
+      {"topic": "SQL Queries", "difficulty": 2, "weightage": 20},
+      {"topic": "Normalization", "difficulty": 4, "weightage": 25},
+      {"topic": "Transaction Management", "difficulty": 5, "weightage": 20},
+      {"topic": "Concurrency Control", "difficulty": 5, "weightage": 10},
+      {"topic": "Indexing and Hashing", "difficulty": 4, "weightage": 10}
+    ],
+    "OS": [
+      {"topic": "Process Management", "difficulty": 3, "weightage": 20},
+      {"topic": "CPU Scheduling", "difficulty": 4, "weightage": 15},
+      {"topic": "Deadlocks", "difficulty": 5, "weightage": 20},
+      {"topic": "Memory Management", "difficulty": 4, "weightage": 25},
+      {"topic": "File Systems", "difficulty": 2, "weightage": 10},
+      {"topic": "Disk Scheduling", "difficulty": 3, "weightage": 10}
+    ],
+    "CN": [
+      {"topic": "OSI and TCP/IP Models", "difficulty": 2, "weightage": 15},
+      {"topic": "Data Link Layer Protocols", "difficulty": 4, "weightage": 20},
+      {"topic": "Network Layer Routing", "difficulty": 5, "weightage": 25},
+      {"topic": "Transport Layer (TCP/UDP)", "difficulty": 4, "weightage": 20},
+      {"topic": "Application Layer Protocols", "difficulty": 2, "weightage": 10},
+      {"topic": "Network Security", "difficulty": 3, "weightage": 10}
+    ],
+    "Math": [
+      {"topic": "Probability", "difficulty": 3, "weightage": 15},
+      {"topic": "Statistics", "difficulty": 4, "weightage": 20},
+      {"topic": "Linear Algebra", "difficulty": 5, "weightage": 25},
+      {"topic": "Calculus", "difficulty": 4, "weightage": 15},
+      {"topic": "Discrete Mathematics", "difficulty": 3, "weightage": 15},
+      {"topic": "Numerical Methods", "difficulty": 4, "weightage": 10}
+    ],
+    "Software Engineering": [
+      {"topic": "SDLC Models", "difficulty": 2, "weightage": 15},
+      {"topic": "Requirements Engineering", "difficulty": 3, "weightage": 15},
+      {"topic": "Software Design", "difficulty": 4, "weightage": 20},
+      {"topic": "Software Testing", "difficulty": 3, "weightage": 25},
+      {"topic": "Agile Methodologies", "difficulty": 2, "weightage": 15},
+      {"topic": "Software Maintenance", "difficulty": 2, "weightage": 10}
+    ]
+  }
+}
